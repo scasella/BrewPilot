@@ -2,6 +2,8 @@
 
 A native macOS menu bar app for managing Homebrew services. Start, stop, and restart services like Redis, PostgreSQL, nginx, and MySQL with one click — no terminal needed.
 
+![BrewPilot screenshot](screenshot.png)
+
 ## Why it exists
 
 Every developer with Homebrew services types `brew services list`, `brew services start redis`, `brew services stop postgresql@16` dozens of times a week. BrewPilot puts all of that in your menu bar: see what's running at a glance, click to start or stop.
